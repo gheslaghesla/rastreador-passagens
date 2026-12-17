@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-17",
+ "coletado_em": "2026-12-17T15:02-03:00",
+ "resultados": [
+  {
+   "origem": "GRU",
+   "destino": "IAH",
+   "ida": "2027-04-25",
+   "volta": "2027-05-03",
+   "preco": 6006,
+   "cia": "Air Canada, United",
+   "paradas": 1,
+   "duracao": "23 hr 9 min",
+   "partida": "9:35 PM on Sun, Apr 25",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-24",
+   "volta": "2027-05-03",
+   "preco": 6226,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "29 hr 49 min",
+   "partida": "7:30 AM on Sat, Apr 24",
+   "nivel": "high"
+  }
+ ],
+ "erros": 82
+}
