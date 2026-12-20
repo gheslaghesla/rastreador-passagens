@@ -1,0 +1,19 @@
+{
+ "data": "2026-12-20",
+ "coletado_em": "2026-12-20T14:04-03:00",
+ "resultados": [
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-25",
+   "volta": "2027-05-03",
+   "preco": 5455,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "14 hr 22 min",
+   "partida": "1:40 AM on Sun, Apr 25",
+   "nivel": "typical"
+  }
+ ],
+ "erros": 83
+}
