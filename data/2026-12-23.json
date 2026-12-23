@@ -1,0 +1,55 @@
+{
+ "data": "2026-12-23",
+ "coletado_em": "2026-12-23T15:47-03:00",
+ "resultados": [
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-24",
+   "volta": "2027-05-02",
+   "preco": 5540,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "14 hr 22 min",
+   "partida": "1:40 AM on Sat, Apr 24",
+   "nivel": "high"
+  },
+  {
+   "origem": "GRU",
+   "destino": "DFW",
+   "ida": "2027-04-25",
+   "volta": "2027-05-02",
+   "preco": 6307,
+   "cia": "Avianca",
+   "paradas": 1,
+   "duracao": "14 hr 20 min",
+   "partida": "1:20 AM on Sun, Apr 25",
+   "nivel": "high"
+  },
+  {
+   "origem": "GRU",
+   "destino": "DFW",
+   "ida": "2027-04-25",
+   "volta": "2027-05-03",
+   "preco": 6307,
+   "cia": "Avianca",
+   "paradas": 1,
+   "duracao": "14 hr 20 min",
+   "partida": "1:20 AM on Sun, Apr 25",
+   "nivel": "high"
+  },
+  {
+   "origem": "GRU",
+   "destino": "DAL",
+   "ida": "2027-04-25",
+   "volta": "2027-05-02",
+   "preco": 6792,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "23 hr 44 min",
+   "partida": "11:40 AM on Sun, Apr 25",
+   "nivel": "typical"
+  }
+ ],
+ "erros": 80
+}
