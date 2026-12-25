@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-25",
+ "coletado_em": "2026-12-25T15:36-03:00",
+ "resultados": [
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-23",
+   "volta": "2027-05-02",
+   "preco": 6106,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "25 hr 16 min",
+   "partida": "12:10 PM on Fri, Apr 23",
+   "nivel": "high"
+  },
+  {
+   "origem": "GRU",
+   "destino": "HOU",
+   "ida": "2027-04-24",
+   "volta": "2027-05-03",
+   "preco": 8138,
+   "cia": "Delta",
+   "paradas": 1,
+   "duracao": "16 hr 21 min",
+   "partida": "10:50 PM on Sat, Apr 24",
+   "nivel": "typical"
+  }
+ ],
+ "erros": 82
+}
