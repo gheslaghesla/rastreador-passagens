@@ -1,0 +1,31 @@
+{
+ "data": "2026-12-27",
+ "coletado_em": "2026-12-27T16:55-03:00",
+ "resultados": [
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-25",
+   "volta": "2027-05-02",
+   "preco": 5405,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "14 hr 22 min",
+   "partida": "1:40 AM on Sun, Apr 25",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "IAH",
+   "ida": "2027-04-24",
+   "volta": "2027-05-03",
+   "preco": 5598,
+   "cia": "COPA, United",
+   "paradas": 1,
+   "duracao": "12 hr 40 min",
+   "partida": "1:40 AM on Sat, Apr 24",
+   "nivel": "typical"
+  }
+ ],
+ "erros": 82
+}
