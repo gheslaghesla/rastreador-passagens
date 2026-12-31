@@ -1,0 +1,67 @@
+{
+ "data": "2026-12-31",
+ "coletado_em": "2026-12-31T16:19-03:00",
+ "resultados": [
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-24",
+   "volta": "2027-05-02",
+   "preco": 5177,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "29 hr 56 min",
+   "partida": "7:30 AM on Sat, Apr 24",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-23",
+   "volta": "2027-05-02",
+   "preco": 5368,
+   "cia": "Gol, United",
+   "paradas": 2,
+   "duracao": "18 hr 30 min",
+   "partida": "4:10 PM on Fri, Apr 23",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-23",
+   "volta": "2027-05-03",
+   "preco": 5368,
+   "cia": "Azul, United",
+   "paradas": 2,
+   "duracao": "17 hr 30 min",
+   "partida": "5:10 PM on Fri, Apr 23",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "AUS",
+   "ida": "2027-04-24",
+   "volta": "2027-05-03",
+   "preco": 5614,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "14 hr 22 min",
+   "partida": "1:40 AM on Sat, Apr 24",
+   "nivel": "high"
+  },
+  {
+   "origem": "POA",
+   "destino": "DAL",
+   "ida": "2027-04-25",
+   "volta": "2027-05-03",
+   "preco": 8984,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "21 hr 30 min",
+   "partida": "4:05 PM on Sun, Apr 25",
+   "nivel": "high"
+  }
+ ],
+ "erros": 79
+}
