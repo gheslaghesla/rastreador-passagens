@@ -1,0 +1,163 @@
+{
+ "data": "2027-01-01",
+ "coletado_em": "2027-01-01T16:40-03:00",
+ "resultados": [
+  {
+   "origem": "GRU",
+   "destino": "AUS",
+   "ida": "2027-04-23",
+   "volta": "2027-05-03",
+   "preco": 4125,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "16 hr 17 min",
+   "partida": "11:45 PM on Fri, Apr 23",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "AUS",
+   "ida": "2027-04-25",
+   "volta": "2027-05-02",
+   "preco": 4125,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "12 hr 52 min",
+   "partida": "3:10 AM on Sun, Apr 25",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "AUS",
+   "ida": "2027-04-25",
+   "volta": "2027-05-03",
+   "preco": 4125,
+   "cia": "COPA",
+   "paradas": 1,
+   "duracao": "12 hr 52 min",
+   "partida": "3:10 AM on Sun, Apr 25",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "AUS",
+   "ida": "2027-04-24",
+   "volta": "2027-05-02",
+   "preco": 4142,
+   "cia": "United",
+   "paradas": 1,
+   "duracao": "15 hr 38 min",
+   "partida": "9:30 PM on Sat, Apr 24",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "AUS",
+   "ida": "2027-04-24",
+   "volta": "2027-05-03",
+   "preco": 4142,
+   "cia": "United",
+   "paradas": 1,
+   "duracao": "15 hr 38 min",
+   "partida": "9:30 PM on Sat, Apr 24",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "DFW",
+   "ida": "2027-04-24",
+   "volta": "2027-05-02",
+   "preco": 5220,
+   "cia": "Gol, Avianca",
+   "paradas": 2,
+   "duracao": "21 hr 20 min",
+   "partida": "6:20 PM on Sat, Apr 24",
+   "nivel": "typical"
+  },
+  {
+   "origem": "POA",
+   "destino": "DAL",
+   "ida": "2027-04-23",
+   "volta": "2027-05-02",
+   "preco": 5227,
+   "cia": "Gol, Delta",
+   "paradas": 2,
+   "duracao": "23 hr 15 min",
+   "partida": "2:20 PM on Fri, Apr 23",
+   "nivel": "low"
+  },
+  {
+   "origem": "GRU",
+   "destino": "DAL",
+   "ida": "2027-04-25",
+   "volta": "2027-05-03",
+   "preco": 6646,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "23 hr 44 min",
+   "partida": "11:40 AM on Sun, Apr 25",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "DAL",
+   "ida": "2027-04-25",
+   "volta": "2027-05-02",
+   "preco": 6816,
+   "cia": "LATAM, Delta",
+   "paradas": 2,
+   "duracao": "23 hr 44 min",
+   "partida": "11:40 AM on Sun, Apr 25",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "SAT",
+   "ida": "2027-04-23",
+   "volta": "2027-05-03",
+   "preco": 7364,
+   "cia": "Aeromexico",
+   "paradas": 1,
+   "duracao": "26 hr 11 min",
+   "partida": "12:00 PM on Fri, Apr 23",
+   "nivel": "high"
+  },
+  {
+   "origem": "GRU",
+   "destino": "SAT",
+   "ida": "2027-04-24",
+   "volta": "2027-05-03",
+   "preco": 7478,
+   "cia": "Aeromexico",
+   "paradas": 1,
+   "duracao": "26 hr 11 min",
+   "partida": "12:00 PM on Sat, Apr 24",
+   "nivel": "typical"
+  },
+  {
+   "origem": "GRU",
+   "destino": "SAT",
+   "ida": "2027-04-23",
+   "volta": "2027-05-02",
+   "preco": 7627,
+   "cia": "Aeromexico",
+   "paradas": 1,
+   "duracao": "26 hr 11 min",
+   "partida": "12:00 PM on Fri, Apr 23",
+   "nivel": "high"
+  },
+  {
+   "origem": "GRU",
+   "destino": "SAT",
+   "ida": "2027-04-24",
+   "volta": "2027-05-02",
+   "preco": 7747,
+   "cia": "American",
+   "paradas": 1,
+   "duracao": "13 hr 49 min",
+   "partida": "10:55 PM on Sat, Apr 24",
+   "nivel": "high"
+  }
+ ],
+ "erros": 71
+}
